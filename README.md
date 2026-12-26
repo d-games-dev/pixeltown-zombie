@@ -4,7 +4,7 @@
 
 Scrivi il nome di un paese o di una città vera e prova a sopravvivere alle ondate di zombie per le sue strade, in scala 1:1 e in pixel-art.
 
-## ▶️ [Gioca subito nel browser](https://TUONOME.github.io/pixeltown-zombie/)
+## ▶️ [Gioca subito nel browser](https://d-games-dev.github.io/pixeltown-zombie/)
 
 ## ⬇️ [Scarica il gioco](../../releases/latest/download/Pixeltown-Zombie.html)
 
