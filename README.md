@@ -4,7 +4,7 @@
 
 Scrivi il nome di un paese o di una città vera e prova a sopravvivere alle ondate di zombie per le sue strade, in scala 1:1 e in pixel-art.
 
-## ▶️ [Gioca subito nel browser](https://d-games-dev.github.io/pixeltown-zombie/)
+## ▶️ [Gioca subito nel browser](https://TUONOME.github.io/pixeltown-zombie/)
 
 ## ⬇️ [Scarica il gioco](../../releases/latest/download/Pixeltown-Zombie.html)
 
@@ -24,13 +24,31 @@ Il gioco è un unico file HTML: scaricalo e aprilo con un doppio clic. Non si in
 - Nelle case visitabili le finestre sono vere: si vede fuori e si può sparare o lanciare granate dall'interno. Gli zombie passano solo dalla porta.
 - Le **granate** si trovano in giro come le armi, per strada e nelle case: ogni cassa ne dà due e se ne portano al massimo quattro. Si raccolgono passandoci sopra e non occupano il posto di un'arma. Attento a non restare vicino allo scoppio.
 
-## Bauli, monete e stazioni
+## Bauli, soldi tallici e stazioni
 
-- In circa due case visitabili su cinque c'è un **baule**, e qualcuno, raro, è all'aperto. Non sono segnati sulla mappa: bisogna cercarli.
-- Dentro ci sono quasi sempre **monete**, a volte un'arma bianca o una pistola, a volte niente. Cambiano a ogni partita.
-- Con le monete si compra alle tre **stazioni**, grandi cassoni lontani fra loro, segnati sulla mappa grande (M): Caserma (C), Officina (O) e Laboratorio (L). Vendono tutte le armi comuni e tre armi speciali ciascuna.
+- In **ogni casa visitabile c'è un baule**, e qualcuno, raro, è all'aperto. Può contenere soldi tallici, un'arma bianca o una pistola, oppure essere vuoto. I bauli non sono segnati sulla mappa: bisogna cercarli.
+- Il numero di case visitabili si adatta alla zona: in città se ne aprono solo alcune, ben distribuite, mentre in campagna si aprono quasi tutte. Dove le case sono poche, i bauli sono più ricchi. Nei paesi in pendenza le case hanno qualche gradino davanti alla porta.
+- Dentro ci sono quasi sempre **soldi tallici**, a volte un'arma bianca o una pistola, a volte niente. Cambiano a ogni partita.
+- Con i soldi tallici si compra alle tre **stazioni**, grandi cassoni lontani fra loro, segnati sulla mappa grande (M): Caserma (C), Officina (O) e Laboratorio (L). Vendono tutte le armi comuni e tre armi speciali ciascuna.
 - Mentre il menù della stazione è aperto il gioco **non si ferma**.
-- Le munizioni delle armi speciali si comprano solo alle stazioni.
+- Le munizioni delle armi speciali si comprano solo alle stazioni. Motosega e lanciafiamme non ne hanno bisogno: la carica si consuma usandole e si rifà da sola quando smetti. Se la svuoti del tutto, devi aspettare che torni al 40%.
+
+## Bibite
+
+In ogni mappa ci sono **due distributori**, sempre dentro una casa visitabile e segnati sulla mappa grande (M) con una **B**. Se la zona ha dei negozi, uno dei due è lì dentro. Ognuno vende quattro bibite, e se ne possono avere al massimo **tre**: l'effetto dura finché non muori.
+
+| Bibita | Soldi tallici | Effetto |
+|---|---|---|
+| Ogre Stout | 1250 | reggi 5 colpi invece di 3 |
+| Tallic Water | 850 | il fiato torna il 30% più in fretta |
+| Angel Fizz | 1000 | rianimi in 2 secondi invece di 3; da solo, ti rialzi una volta e poi sparisce |
+| Sacrificial Twig | 1250 | se muori riparti da un altro punto e i tuoi resti conservano armi e bibite, tranne la Twig |
+| Quick Fizz | 850 | ricarichi il 40% più in fretta |
+| Mule Kick | 1500 | porti tre armi (1, 2, 3; le mani sono il 4) |
+| Rage Brew | 1500 | +30% ai danni di armi da fuoco e speciali |
+| Mimic Tear | 2500 | una tua copia spettrale ti segue e combatte con l'arma che hai in mano; ha il doppio della tua vita e se muore sparisce |
+
+- In compagnia, la Sacrificial Twig vale quando nessuno ti rianima: rientri all'ondata dopo e puoi andare a riprendere le tue cose. Se cadete tutti, la partita finisce.
 
 ## Giocare con gli amici
 
@@ -42,7 +60,7 @@ Si può giocare in cooperativa **fino a 4**, ognuno dal suo computer.
 - Prima di giocare, con **Personaggio** scegli nome, sesso, capelli, pelle e vestiti.
 - Chi viene abbattuto resta a terra 45 secondi: un compagno può rianimarlo tenendo premuto **E** (X / Quadrato). Altrimenti rientra all'ondata dopo.
 - Tutti devono avere la stessa versione del gioco.
-- Le monete vanno a chi apre il baule.
+- I soldi tallici vanno a chi apre il baule.
 - Sulle auto si sale insieme, sulle moto in due.
 - In compagnia il gioco non va in pausa. Se chi ospita chiude, gli altri continuano da soli.
 
@@ -50,7 +68,7 @@ I computer si collegano direttamente tra loro, quindi gioca solo con persone di 
 
 ## Armi
 
-| Arma | Tipo | Caricatore | Monete |
+| Arma | Tipo | Caricatore | Soldi tallici |
 |---|---|---|---|
 | Beretta 92 | pistola | 15 | 50 |
 | M1 Garand | fucile semiautomatico | 8 | 100 |
@@ -62,17 +80,17 @@ I computer si collegano direttamente tra loro, quindi gioca solo con persone di 
 | MG 42 | mitragliatrice | 75 | 450 |
 | Granata | | | 30 |
 
-| Arma speciale | Dove | Monete | Cosa fa |
+| Arma speciale | Dove | Soldi tallici | Cosa fa |
 |---|---|---|---|
-| Doppie Uzi | Caserma | 600 | una per mano, velocissime, non si mira |
-| Lanciarazzi | Caserma | 900 | spazza via un gruppo, ma ferisce anche te |
-| Minigun | Caserma | 1100 | una pioggia di colpi, ma ti rallenta |
-| Motosega | Officina | 400 | da vicino, va a benzina |
-| Sparachiodi | Officina | 500 | silenziosa, inchioda gli zombie sul posto |
-| Lanciafiamme | Officina | 800 | incendia tutti quelli davanti a te |
-| Cannone congelante | Laboratorio | 700 | li congela: poi vanno in frantumi |
-| Cannone a onda d'urto | Laboratorio | 1000 | li scaraventa via |
-| Fucile Tesla | Laboratorio | 1200 | la scarica salta da uno all'altro |
+| Doppie Uzi | Caserma | 1010 | una per mano, velocissime, non si mira |
+| Lanciarazzi | Caserma | 1520 | spazza via un gruppo, ma ferisce anche te |
+| Minigun | Caserma | 1860 | una pioggia di colpi, ma ti rallenta |
+| Motosega | Officina | 680 | fa a pezzi da vicino, si ricarica da sola |
+| Sparachiodi | Officina | 850 | silenziosa, inchioda gli zombie sul posto |
+| Lanciafiamme | Officina | 1350 | incendia tutti quelli davanti a te, si ricarica da solo |
+| Cannone congelante | Laboratorio | 1180 | li congela: poi vanno in frantumi |
+| Cannone a onda d'urto | Laboratorio | 1690 | li scaraventa via |
+| Fucile Tesla | Laboratorio | 2030 | la scarica salta da uno all'altro |
 
 Se possiedi già un'arma, alla stazione ne compri le munizioni a circa il 15% del prezzo.
 
@@ -130,6 +148,13 @@ Collegalo e premi un tasto: il gioco lo riconosce da solo. Funziona anche nei me
 Sensibilità, mira assistita e vibrazione si regolano nel menu di pausa.
 
 Nelle opzioni ci sono atmosfera (crepuscolo, notte, giorno), neve, alberi, musica e volumi.
+
+## Se va a scatti
+
+- Controlla che nel browser sia attiva l'**accelerazione grafica** (Impostazioni, voce Sistema). Il menu di pausa mostra quale scheda grafica è in uso e avvisa se non ce n'è una.
+- Nel menu di pausa abbassa la **Qualità grafica** oppure il numero di alberi.
+- In una grande città scegli una zona più piccola: meno edifici da caricare, meno memoria occupata.
+- "Mostra i fotogrammi al secondo" fa vedere quanto è fluido il gioco: 60 è l'ideale.
 
 ## Cosa è reale
 
