@@ -4,7 +4,7 @@
 
 Scrivi il nome di un paese o di una città vera e prova a sopravvivere alle ondate di zombie per le sue strade, in scala 1:1 e in pixel-art.
 
-## ▶️ [Gioca subito nel browser](https://d-games-dev.github.io/pixeltown-zombie/)
+## ▶️ [Gioca subito nel browser](https://TUONOME.github.io/pixeltown-zombie/)
 
 ## ⬇️ [Scarica il gioco](../../releases/latest/download/Pixeltown-Zombie.html)
 
@@ -64,7 +64,7 @@ Si può giocare in cooperativa **fino a 4**, ognuno dal suo computer.
 - Sulle auto si sale insieme, sulle moto in due.
 - In compagnia il gioco non va in pausa. Se chi ospita chiude, gli altri continuano da soli.
 
-I computer si collegano direttamente tra loro, quindi gioca solo con persone di cui ti fidi. Un servizio pubblico gratuito (PeerJS) li fa incontrare. Alcune reti, come quelle di scuole e uffici, possono bloccare il collegamento.
+I computer si collegano direttamente tra loro, quindi gioca solo con persone di cui ti fidi. Un servizio pubblico gratuito (PeerJS) li fa incontrare. Se la vostra rete blocca il collegamento diretto, dopo pochi secondi il gioco passa da solo da un ripetitore pubblico gratuito (EMQX, HiveMQ o Eclipse): i dati della partita viaggiano cifrati, con un po’ di ritardo in più. Dovete avere tutti la stessa versione del gioco.
 
 ## Armi
 
